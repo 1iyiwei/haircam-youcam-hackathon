@@ -1,12 +1,15 @@
-# HairCam — [YouCam API Skin AI & eCommerce VTO Hackathon](https://youcam-api-skin-ai-ecommerce.devpost.com/)
+# HairCam
+
+Built for the [YouCam API Skin AI & eCommerce VTO Hackathon](https://youcam-api-skin-ai-ecommerce.devpost.com/).
 
 [Ideation](docs/hair.md) · [Submission](docs/submission.md) · [Demo video](https://youtu.be/DO1TYv7YM1s) · [Try the bot](https://t.me/HairCamBot)
 
 See the cut before you commit: on your face, in your city's weather, as it grows out, and in motion.
 
-HairCam is a virtual hairstylist you chat with on Telegram ([@HairCamBot](https://t.me/HairCamBot)). It asks
-about the look you want, your photo, where you live and your lifestyle, then shows recommended cuts on your
-own photo and helps you find a stylist and products. The same pipeline also powers a web app.
+Meet HairCam, a virtual hairstylist on Telegram ([@HairCamBot](https://t.me/HairCamBot)). Chat with it about
+what you want, share a photo and tell it where you live and how you style your hair. HairCam will recommend
+cuts, preview them on your own photo, and help you find a stylist and products. The same experience is also
+available in a web app.
 
 ## Run
 
